@@ -14,4 +14,4 @@ COPY --from=build /app/publish .
 
 EXPOSE 8080
 
-ENTRYPOINT ["dotnet","POS.API.dll"]
+ENTRYPOINT ["dotnet","POS.dll"]
